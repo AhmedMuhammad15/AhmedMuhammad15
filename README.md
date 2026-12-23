@@ -1,26 +1,26 @@
 # Hi, I'm Ahmed Muhammad
 
-Final-year **BS Software Engineering** student at **Sindh Madressatul Islam University (SMIU)** in Karachi, Pakistan (graduating June 2027).
+I'm a final-year **Software Engineering** student at **SMIU**, Karachi.
 
-I focus on building practical, user-friendly software, testing products thoroughly before release, and using AI tools responsibly to speed up research, debugging, and documentation.
+I enjoy building useful web apps, testing them properly before release, and using AI tools to work smarter and debug faster.
 
 ### Experience
 - **QA & Product Testing Intern — Buno** *(Remote, 2026)*  
-  Manual, functional, exploratory, and regression testing across web modules, Chrome DevTools inspection, and reproducible bug reporting in Jira.
+  Tested web modules manually, checked UI and network issues using Chrome DevTools, and reported clear bugs in Jira.
 - **Data Science Intern — Aptura Tech Solutions** *(Remote, Jul – Aug 2026)*  
-  Data cleaning, exploratory data analysis (EDA), and SQL/Python validation across 50,000+ records.
+  Cleaned and checked 50,000+ rows of data using Python and SQL.
 
-### Core Tools & Technologies
-- **Languages & Web:** Python, JavaScript, React.js (basics), HTML5, CSS3, SQL
-- **QA & Testing:** Manual & Functional Testing, Test Case Design, Jira, Chrome DevTools, Google Lighthouse
-- **Data & AI Workflows:** Pandas, NumPy, Prompt Engineering, AI-Assisted Testing & Debugging (ChatGPT, Gemini, GitHub Copilot, Ollama)
-- **Design & Collaboration:** Figma, Git, GitHub
+### Tools I Use
+- **Web & Code:** Python, JavaScript, React (basics), HTML, CSS, SQL
+- **Testing:** Manual & Functional Testing, Test Cases, Jira, Chrome DevTools, Google Lighthouse
+- **Data & AI:** Pandas, NumPy, Prompt Engineering, AI Tools (ChatGPT, Gemini, GitHub Copilot, Ollama)
+- **Design & Git:** Figma, Git, GitHub
 
 ### Certifications
 - **Microsoft Python Development** Professional Certificate
 - **Microsoft UX Design** Professional Certificate
 - **Google AI Essentials** & **Google Prompting Essentials**
-- **Commonwealth Bank** — Introduction to Software Engineering Job Simulation (Forage)
+- **Commonwealth Bank** — Software Engineering Job Simulation (Forage)
 
 ### Connect
 - **Portfolio:** [ahmedmuhammadtech.netlify.app](https://ahmedmuhammadtech.netlify.app)
